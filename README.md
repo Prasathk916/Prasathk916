@@ -1,32 +1,117 @@
-# **Hello!👋🏻**
-##  ***This is Prasath K🚀***
-***🎓Pursuing B.TECH Information Technology at NPRGI***
-***🚀 Tech Explorer | ⚙️ Automotive Enthusiast 📈 Always learning, building, and experimenting***
+# 👋 Hi, I'm Prasath K
 
-## ***About me🤙🏻***
-***I'm a B.Tech Information Technology student at NPR College of Engineering and Technology. I have a strong foundation in Python programming and have completed an advanced level course in Power BI. I am passionate about data analysis, software development, and exploring new technologies. Through my GitHub projects, I aim to showcase my skills and continuously learn by collaborating with the developer community.***
+### B.Tech Information Technology Student | Aspiring Software Engineer | Full-Stack & AI Developer
 
+\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Building+practical+software+solutions;Exploring+AI+and+automation;Learning+by+building+real+projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=22\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Building+practical+software+solutions;Exploring+AI+and+automation;Learning+by+building+real+projects)" alt="Typing introduction" /> \</p>
 
-![Alt Text](https://64.media.tumblr.com/2cb3fa0063f6b417f14c9626a79cc4fb/tumblr_ofuf0yiSME1tslewgo1_540.gif) 
-## ***Tech Stack🤖***
-![Alt Text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQqbr2RpgfntcBKFVPwtTtVwifVRY7jPXb-TA&s)
-![Alt Text](https://images.saasworthy.com/microsoftpowerbidesktop_11508_logo_1667376730_vyfzp.png)
-![Alt Text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCabYF9ds2Xn6B67cHys0C1IYufBMUqIVBYsMBrspPPnw51BvYot26vtCug5PqzG0UNp4&usqp=CAU)
-![Alt Text](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRC-mKvRLZnhwQC44Haci9zQhFaKdzN7DBHVA&s)
+\<p align="center">   \<a href="[https://github.com/Prasathk916](https://github.com/Prasathk916)">     \<img src="[https://img.shields.io/badge/GitHub-Prasathk916-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Prasathk916-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/kasi-prasath-k-3b0a60328](https://www.linkedin.com/in/kasi-prasath-k-3b0a60328)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
 
-## ***Certificates & Courses📜***
-#### ***Generative Ai🤖***
-#### ***Advanced level in PowerBI📈***
+---
 
-## ***Technical Skills🔋***
-#### ***Tools like GPT5,Imagine and Github🪖***
-#### ***Programming:Python,Java🪖***
+## 👨‍💻 About Me
 
+I'm a **B.Tech Information Technology student at NPR College of Engineering and Technology**, passionate about software development, artificial intelligence, and building practical technology solutions.
 
-***As a passionate and curious B.Tech Information Technology student, I am continuously learning and building projects that reflect my growing skills in software development, data structures, and emerging technologies. I use this GitHub space to document my journey, collaborate on meaningful projects, and contribute to the tech community. I'm always open to new opportunities, challenges, and collaborations—feel free to connect!***
-## ***Links🔗***
-### ***LinkedIn*** : www.linkedin.com/in/kasi-prasath-k-3b0a60328
-### ***Github*** : https://github.com/Prasathk916
-### ***Let’s catch up🚿***
-### **Contact📞63818 00551**
-### **Mail📧 kprasath275@gmail.com**
+I enjoy turning ideas into working projects, exploring new technologies, and continuously improving my development skills.
+
+- 🎓 Pursuing B.Tech in Information Technology.
+- 💻 Developing skills in Python, Java, C, and full-stack development.
+- 🤖 Exploring AI applications, automation, and intelligent systems.
+- 📊 Interested in data analytics and business intelligence.
+- 🚀 Building projects that solve practical problems.
+- 🤝 Interested in internships, collaborative projects, and software engineering opportunities.
+
+**My approach:** Learn continuously. Build practically. Improve consistently.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. PARO — Personal AI Companion
+
+A personal AI companion project focused on making everyday digital interactions more useful.
+
+- AI-powered conversational interface.
+- Voice interaction and memory features.
+- Personal productivity and automation direction.
+- PARO CallDesk for customer workflow management.
+- Exploring cloud and local AI provider integration.
+
+**Focus:** Full-stack development, AI integration, application architecture.
+
+🔗 [Explore PARO on GitHub](https://github.com/Prasathk916/PARO)
+
+### 2. Zyphora Creations
+
+Co-founded a digital solutions studio focused on building digital experiences and technology solutions.
+
+- Website and application development.
+- Software and AI-related solutions.
+- Branding and creative digital services.
+
+**Focus:** Entrepreneurship, client-oriented development, digital solutions.
+
+### 3. Other Development Projects
+
+Explore my repositories for programming experiments, learning projects, and practical development work.
+
+🔗 [View all repositories](https://github.com/Prasathk916?tab=repositories)
+
+---
+
+## 🛠️ Technologies & Tools
+
+### Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,c,js](https://skillicons.dev/icons?i=python,java,c,js)" /> \</p>
+
+### Web & Application Development
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,supabase](https://skillicons.dev/icons?i=html,css,react,supabase)" /> \</p>
+
+### Database, Analytics & Tools
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=mysql,git,github,vscode](https://skillicons.dev/icons?i=mysql,git,github,vscode)" /> \</p>
+
+- **Data Analytics:** Power BI
+- **Workflow Automation:** Exploring n8n
+- **AI Tools:** Exploring generative AI and AI-assisted development
+
+---
+
+## 🎓 Learning & Professional Experience
+
+- **Profusion** — One-month full-stack development internship, working with React, Supabase, authentication, and dashboards.
+- **GUVI** — Generative AI course.
+- **Intel** — AI for All.
+- **LetsUpgrade** — SQL Bootcamp.
+- **Thiagarajar College of Engineering, Madurai** — AI workshop.
+- **Power BI** — Advanced-level course.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=Prasathk916&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Prasathk916\&show_icons=true\&theme=tokyonight\&hide_border=true\&rank_icon=github)" alt="GitHub statistics" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Prasathk916&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Prasathk916\&layout=compact\&theme=tokyonight\&hide_border=true)" alt="Most used languages" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=Prasathk916&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Prasathk916\&theme=tokyonight\&hide_border=true)" alt="GitHub contribution streak" /> \</p>
+
+---
+
+## 🎯 Current Focus
+
+- Improving problem-solving and programming fundamentals.
+- Strengthening full-stack development skills.
+- Building and improving PARO.
+- Exploring AI systems and automation.
+- Preparing for software engineering opportunities.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always interested in learning, collaborating, and connecting with people building useful technology.
+
+\<p align="center">   \<a href="[https://www.linkedin.com/in/kasi-prasath-k-3b0a60328](https://www.linkedin.com/in/kasi-prasath-k-3b0a60328)">     \<img src="[https://img.shields.io/badge/LinkedIn-Let](https://img.shields.io/badge/LinkedIn-Let)'s_Connect-0A66C2?style=for-the-badge&logo=linkedin" />   \</a>   \<a href="[https://github.com/Prasathk916](https://github.com/Prasathk916)">     \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github)" />   \</a> \</p>
+
+\<p align="center">   \<i>"Building today what I want to become tomorrow."\</i> \</p>
