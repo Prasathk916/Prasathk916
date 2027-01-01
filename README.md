@@ -64,7 +64,7 @@ Building a personal AI companion focused on everyday assistance and productivity
 
 ### 3. Zyphora Creations
 
-Co-founded a digital solutions studio focused on websites, applications, software, AI-related solutions, and branding.
+Founded a digital solutions studio focused on websites, applications, software, AI-related solutions, and branding.
 
 **Focus:** Entrepreneurship, client-oriented development, digital solutions.
 
